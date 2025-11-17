@@ -16,6 +16,7 @@ public class RealImage implements MyImage {
         frame.pack();
     }
 
+    @Override
     public void display() {
         frame.setVisible(true);
     }

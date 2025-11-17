@@ -4,6 +4,7 @@ import java.util.List;
 
 import ucu.edu.ua.apps.task1.User;
 import ucu.edu.ua.apps.task3.MyImage;
+import ucu.edu.ua.apps.task3.RealImage;
 
 public class Main {
     public static void main(String[] args) {
@@ -16,7 +17,7 @@ public class Main {
         System.out.println(user);
 
 
-        MyImage img = RealImage("/home/yagodanr/Pictures/_DSC0247.jpg");
+        MyImage img = new RealImage("/home/yagodanr/Pictures/_DSC0247.jpg");
         img.display();
     }
 }
