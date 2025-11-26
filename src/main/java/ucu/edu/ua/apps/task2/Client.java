@@ -9,11 +9,13 @@ public class Client {
     private String name;
     private int age;
     private Gender sex;
-    public Client(String name, int age, Gender sex) {
+    private String email;
+    public Client(String name, int age, Gender sex, String email) {
         this.id = counterId++;
         this.name = name;
         this.age = age;
         this.sex = sex;
+        this.email = email;
     }
 
 
